@@ -1,0 +1,181 @@
+{
+  "nbformat": 4,
+  "nbformat_minor": 0,
+  "metadata": {
+    "colab": {
+      "provenance": []
+    },
+    "kernelspec": {
+      "name": "python3",
+      "display_name": "Python 3"
+    },
+    "language_info": {
+      "name": "python"
+    }
+  },
+  "cells": [
+    {
+      "cell_type": "code",
+      "execution_count": null,
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "i2-1lOGCGco_",
+        "outputId": "580b4217-7040-4757-cd7b-4e8006cc92bd"
+      },
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Enter the first number: 50\n",
+            "Enter the second number: 20\n",
+            "Enter an operator (+, -, *, /): *\n",
+            "Result: 1000.0\n"
+          ]
+        }
+      ],
+      "source": [
+        "# Simple Calculator Program\n",
+        "\n",
+        "num1 = float(input(\"Enter the first number: \"))\n",
+        "num2 = float(input(\"Enter the second number: \"))\n",
+        "\n",
+        "operator = input(\"Enter an operator (+, -, *, /): \")\n",
+        "\n",
+        "if operator == \"+\":\n",
+        "    result = num1 + num2\n",
+        "    print(\"Result:\", result)\n",
+        "elif operator == \"-\":\n",
+        "    result = num1 - num2\n",
+        "    print(\"Result:\", result)\n",
+        "elif operator == \"*\":\n",
+        "    result = num1 * num2\n",
+        "    print(\"Result:\", result)\n",
+        "elif operator == \"/\":\n",
+        "    if num2 != 0:\n",
+        "        result = num1 / num2\n",
+        "        print(\"Result:\", result)\n",
+        "    else:\n",
+        "        print(\"Error: Division by zero is not allowed.\")\n",
+        "else:\n",
+        "    print(\"Error: Invalid operator entered.\")"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "# Simple Calculator Program\n",
+        "\n",
+        "num1 = float(input(\"Enter the first number: \"))\n",
+        "num2 = float(input(\"Enter the second number: \"))\n",
+        "\n",
+        "operator = input(\"Enter an operator (+, -, *, /): \")\n",
+        "\n",
+        "if operator == \"+\":\n",
+        "    result = num1 + num2\n",
+        "    print(\"Result:\", result)\n",
+        "elif operator == \"-\":\n",
+        "    result = num1 - num2\n",
+        "    print(\"Result:\", result)\n",
+        "elif operator == \"*\":\n",
+        "    result = num1 * num2\n",
+        "    print(\"Result:\", result)\n",
+        "elif operator == \"/\":\n",
+        "    if num2 != 0:\n",
+        "        result = num1 / num2\n",
+        "        print(\"Result:\", result)\n",
+        "    else:\n",
+        "        print(\"Error: Division by zero is not allowed.\")\n",
+        "else:\n",
+        "    print(\"Error: Invalid operator entered.\")"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "tXDBEpPuHEg5",
+        "outputId": "0d3363c3-91cb-4ae5-e3f2-150e45293dd7"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "name": "stdout",
+          "output_type": "stream",
+          "text": [
+            "Enter the first number: 100\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "\n",
+        "# Student Marks and Grading Program\n",
+        "\n",
+        "print(\"STUDENT RESULT CALCULATOR\")\n",
+        "\n",
+        "marks1 = float(input(\"Enter marks in Subject 1: \"))\n",
+        "marks2 = float(input(\"Enter marks in Subject 2: \"))\n",
+        "marks3 = float(input(\"Enter marks in Subject 3: \"))\n",
+        "marks4 = float(input(\"Enter marks in Subject 4: \"))\n",
+        "marks5 = float(input(\"Enter marks in Subject 5: \"))\n",
+        "\n",
+        "# Validate marks\n",
+        "marks = [marks1, marks2, marks3, marks4, marks5]\n",
+        "\n",
+        "if any(mark < 0 or mark > 100 for mark in marks):\n",
+        "    print(\"Error: Marks must be between 0 and 100.\")\n",
+        "else:\n",
+        "    total = sum(marks)\n",
+        "    percentage = total / 5\n",
+        "\n",
+        "    print(\"\\n----- STUDENT RESULT -----\")\n",
+        "    print(\"Total Marks:\", total, \"/ 500\")\n",
+        "    print(\"Percentage:\", percentage, \"%\")\n",
+        "\n",
+        "    if percentage >= 90:\n",
+        "        grade = \"A\"\n",
+        "    elif percentage >= 80:\n",
+        "        grade = \"B\"\n",
+        "    elif percentage >= 70:\n",
+        "        grade = \"C\"\n",
+        "    elif percentage >= 60:\n",
+        "        grade = \"D\"\n",
+        "    else:\n",
+        "        grade = \"Fail\"\n",
+        "\n",
+        "    print(\"Grade:\", grade)\n"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "ymeCXNALICN5",
+        "outputId": "cda1a572-e9b2-4382-c966-bd8e8feb01e7"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "STUDENT RESULT CALCULATOR\n",
+            "Enter marks in Subject 1: 85\n",
+            "Enter marks in Subject 2: 76\n",
+            "Enter marks in Subject 3: 92\n",
+            "Enter marks in Subject 4: 65\n",
+            "Enter marks in Subject 5: 99\n",
+            "\n",
+            "----- STUDENT RESULT -----\n",
+            "Total Marks: 417.0 / 500\n",
+            "Percentage: 83.4 %\n",
+            "Grade: B\n"
+          ]
+        }
+      ]
+    }
+  ]
+}
